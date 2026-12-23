@@ -1,0 +1,59 @@
+CUVAVE    /    RENCANA VALIDASI PERTAMA
+Belum ada wawancara, data transaksi nyata, atau kemitraan yang diklaim.
+
+Tujuan uji awal
+
+Periksa apakah keputusan pasokan benar-benar berubah setelah ongkos
+angkut, hasil timbang, dan mutu penerimaan diperhitungkan. Mulai dari
+satu bank sampah induk dan satu penerima PET yang bersedia berbagi
+contoh anonim. Jika akses belum tersedia, lakukan latihan antarteman
+dengan data contoh dan tandai hasilnya sebagai simulasi.
+
+Pertanyaan untuk wawancara sekitar 15 menit
+
+1. Bisa ceritakan bagaimana pesanan PET terakhir diputuskan dan siapa
+   yang memeriksa hasilnya?
+2. Penawaran apa saja yang tersedia saat itu? Apa yang membuat satu
+   penawaran dipilih dan yang lain dilewati?
+3. Bagaimana berat bersih, mutu, kadar air, dan bahan pengotor diukur?
+   Apa satuan serta ambang yang biasa digunakan?
+4. Kapan terakhir kali berat penerimaan berbeda dari jumlah pesanan?
+   Bagaimana petugas menyelesaikannya? Siapa yang menanggung biayanya?
+5. Apakah kendaraan mengambil lebih dari satu lot dalam sekali jalan?
+   Bagaimana biaya perjalanan dan batas muatan ditentukan?
+6. Dokumen anonim apa yang boleh dipakai untuk menguji perhitungan?
+   Siapa yang perlu memberi persetujuan dan kapan data harus dihapus?
+
+Catatan pelaksanaan
+
+Minta izin terlebih dahulu. Catat proses yang benar-benar terjadi.
+Jangan meminta nama personal, nomor telepon, identitas bank atau kontrak
+lengkap. Simpan kode samaran dan pisahkan data sensitif dari paket demo.
+Ikuti SOP K3 fasilitas. Serahkan timbang dan uji fisik kepada operator.
+
+Gunakan formulir_pilot.csv sebagai skema kosong. Satu baris mewakili satu
+penawaran per pesanan. Sertakan penawaran yang tidak dipilih bila diizinkan.
+Jika ada pengiriman ulang, gunakan id_pesanan berbeda dan rujuk pesanan
+sebelumnya di id_induk. ID lot yang sama tidak boleh muncul dua kali dalam
+pesanan yang sama. Waktu rekonsiliasi dicatat sekali per pesanan. Biaya
+angkut aktual per rute dicatat sekali untuk menghindari duplikasi. Isi
+kolom yang belum diketahui dengan kosong, jangan ubah menjadi nol.
+Kolom ini memerlukan pemetaan sebelum dapat digunakan oleh model.
+
+Cara mengevaluasi
+
+• Rekonstruksi keputusan memakai informasi yang sudah ada sebelum memesan.
+  Simpan data saat tiba hanya untuk memeriksa hasil dan koreksi. Jangan
+  mengasumsikan mutu aktual lot yang tidak dipilih sudah diketahui.
+• Untuk setiap lot, bandingkan pesanan dengan berat diterima, ditahan,
+  dan selisih. Periksa kelebihan timbang secara manual. Dokumentasikan
+  koreksi dan alasannya menggunakan bukti anonim.
+• Hitung biaya bersih dari tagihan bahan sesudah koreksi, angkutan dan
+  penanganan tambahan, termasuk pengiriman pengganti. Bagi dengan kg
+  yang diterima. Jika penerimaan nol, tandai sebagai gagal.
+• Uji kemudahan pemakaian lewat tugas memilih pasokan, menelusuri selisih,
+  dan mengunduh laporan. Catat waktu dan kesalahan sebelum dan sesudah.
+• Usulkan setidaknya 30 catatan anonim untuk uji awal dan dua minggu
+  observasi paralel jika memungkinkan. Laporkan cakupan sesungguhnya.
+  Jangan membuat klaim kausal atau memproyeksikan manfaat tahunan
+  berdasarkan sampel kecil tanpa pembanding yang memadai.

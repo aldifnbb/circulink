@@ -1,0 +1,19 @@
+test_distance (__main__.TestCUVAVE.test_distance) ... ok
+test_dupe (__main__.TestCUVAVE.test_dupe) ... ok
+test_hold (__main__.TestCUVAVE.test_hold) ... ok
+test_in_balance (__main__.TestCUVAVE.test_in_balance) ... ok
+test_incomplete_evidence (__main__.TestCUVAVE.test_incomplete_evidence) ... ok
+test_invalid_grade (__main__.TestCUVAVE.test_invalid_grade) ... ok
+test_margin (__main__.TestCUVAVE.test_margin) ... ok
+test_min_grade_inclusive (__main__.TestCUVAVE.test_min_grade_inclusive) ... ok
+test_minimum (__main__.TestCUVAVE.test_minimum) ... ok
+test_no_receipt (__main__.TestCUVAVE.test_no_receipt) ... ok
+test_overweight (__main__.TestCUVAVE.test_overweight) ... ok
+test_short (__main__.TestCUVAVE.test_short) ... ok
+test_top_up (__main__.TestCUVAVE.test_top_up) ... ok
+test_zero (__main__.TestCUVAVE.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.109s
+
+OK

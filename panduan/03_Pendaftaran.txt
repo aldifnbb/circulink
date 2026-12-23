@@ -1,0 +1,72 @@
+CUVAVE    /    DRAF ISIAN DAN PEMERIKSAAN SEBELUM KIRIM
+Dokumen ini untuk tim. Tidak ada akun yang dibuat atau pendaftaran yang dikirim.
+
+Nama tim      CUVAVE
+Kategori      Mahasiswa
+Institusi     Institut Teknologi Del
+Jumlah        3 orang termasuk ketua
+Subtema       Track 3 – Digital Circular Economy
+
+Judul lengkap
+
+CircuLink: Sistem Optimasi Pertukaran Limbah Plastik PET Berbasis Multi-Objective Optimization dan Digital Material Passport untuk Mendukung Ekonomi Sirkular Industri
+
+Elevator pitch untuk kolom ringkasan
+
+CircuLink membantu pengolah PET memilih pasokan sesuai mutu, biaya dan jarak. Saat timbang menunjukkan kekurangan, paspor setiap lot mencatat berat yang diterima dan ditahan. Sistem kemudian mencari pasokan pengganti tanpa menghitung ulang lot awal. Logikanya telah diuji dalam 252 skenario simulasi.
+
+Versi singkat bila ruang terbatas
+
+CircuLink memilih pasokan PET berdasarkan mutu, biaya dan jarak, lalu mencari cadangan jika hasil timbang menunjukkan kekurangan.
+
+PERIKSA BERSAMA
+
+[ ] Pastikan ejaan nama, NIM, kampus dan program studi ketiga anggota pada
+    sampul. NIM Aldi sudah menggunakan koreksi 41424043.
+[ ] Konfirmasi pembagian peran di Bab V. Cantumkan hanya pengalaman yang
+    benar-benar dapat dibuktikan. Perjelas siapa yang memahami alur bahan.
+    Bila memiliki dosen pendamping, perbarui kolom pada sampul.
+[ ] Pelajari draf dan ulangi pengujian. Periksa aturan orisinalitas serta
+    penggunaan AI sebelum menandatangani dokumen. Pendampingan AI digunakan
+    dalam penyusunan draf, kode dan analisis.
+[ ] Pastikan tim dapat menjelaskan TKT 3 yang diusulkan. FAQ meminta minimal
+    bukti konsep yang diuji pada skala laboratorium. Lampiran berisi bukti
+    komputasi terkontrol. Penilaian kelayakannya berada pada panitia.
+    Jika perlu, tanyakan ke helpdesk apakah log uji komputasi memadai
+    untuk solusi perangkat lunak dan dokumen apa yang masih diperlukan.
+[ ] Sepakati komitmen waktu. Format meminta rencana lima bulan, sedangkan
+    FAQ menyebut akselerasi 90 hari. Gunakan jadwal aktual panitia.
+[ ] Isi email, WhatsApp tim dan data pribadi di formulir resmi. Periksa
+    ulang judul dan konsistensinya dengan PDF setelah perubahan apa pun.
+
+TIGA BERKAS ADMINISTRASI TERPISAH
+
+[ ] PDF proposal maksimal 5 MB. Jika mengubah dokumen Word, ekspor ulang
+    dan periksa jumlah halaman, gambar serta huruf sebelum mengunggah.
+[ ] Satukan kartu identitas ketiga anggota dalam satu PDF sesuai panduan.
+[ ] Ambil surat resmi melalui tombol Unduh Surat Pernyataan pada Juknis.
+    Lengkapi, periksa ketentuan meterai (templat menyebut Rp10.000), lalu
+    minta ketua menandatangani sesuai formulir terkini. Isi surat resmi
+    perlu diperiksa langsung karena tautan singkat tidak dapat dibaca saat
+    penyusunan paket ini.
+[ ] Pada Tim Saya, masukkan tautan Google Drive masing-masing berkas.
+    Pastikan panitia dapat membuka berkas sesuai pengaturan yang diminta.
+    Batasi penyebaran dokumen pribadi dan jangan sertakan identitas di demo.
+[ ] Simpan draf dahulu. Setelah seluruh anggota menyetujui isi dan ketentuan,
+    kirim melalui akun ketua. Perubahan langsung dibatasi setelah pengiriman.
+    Pantau status dan catatan perbaikan. Demo daring dibuat privat untuk
+    pemilik. Gunakan versi luring saat presentasi atau uji hak akses dahulu.
+
+RUJUKAN PENDAFTARAN   /   DIPERIKSA 22 DESEMBER 2026
+
+Buku Panduan Peserta edisi 18 Desember 2026, halaman 12–15.
+Tidak ada kewajiban anggota UPN sesuai panduan dan FAQ meski contoh
+dalam dokumen format menyebut sebaliknya. Juknis memuat enam kriteria.
+Ikuti informasi terbaru di portal untuk setiap perubahan.
+Batas pengumpulan yang tercantum adalah 25 Desember 2026.
+Jangan mengasumsikan jam penutupan tanpa melihat pengumuman resmi.
+
+https://hackathonupnvjt.id/juknis
+https://hackathonupnvjt.id/faq
+https://app.hackathonupnvjt.id/
+https://go.hackathonupnvjt.id/surat-pernyataan

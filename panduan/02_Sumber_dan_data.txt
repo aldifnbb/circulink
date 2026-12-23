@@ -1,0 +1,108 @@
+CIRCULINK   /   ASAL DATA DAN CARA MEMBACA HASIL
+Tanggal penelusuran 22 Desember 2026
+
+A. TIGA CUPLIKAN DATA PUBLIK
+
+Angka dicatat secara manual dari bagian tabel yang terlihat. Halaman dapat
+berubah. Berkas ini hanya memuat 18 baris terpilih. Tidak ada data pribadi
+pelanggan atau nilai kontrak mitra. Periksa kembali izin penggunaan sumber
+bila materi akan disebarluaskan atau digunakan secara komersial.
+
+data/info3r_2026.csv
+Penerbit KLH/BPLH, halaman statistik Info3R
+https://info3r.kemenlh.go.id/statistik
+Lima kategori bahan terpilah yang tampil untuk 2026. Koma desimal ditulis
+sebagai titik dalam CSV. Kolom porsi_tampil_persen mengikuti pembulatan
+situs. Jumlahkan ton_terpilah, lalu bagi nilai PET dengan jumlah tersebut.
+Hasilnya 1.788,72 dari 5.968,12 ton, setara 29,971%. Dasbor masih dalam
+pengembangan. Angka tersebut tidak menunjukkan tingkat daur ulang nasional.
+
+data/sipsn_sampel_2025.csv
+Penerbit KLH/BPLH, SIPSN, fasilitas bank sampah
+https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah
+Sepuluh baris awal yang diamati pada tabel 2025. Seluruhnya berasal dari
+Aceh Barat. Sampel dipilih sesuai urutan tampilan tanpa pengacakan. Awalan
+nama bank sampah disingkat. Kode jenis dan status mengikuti tabel. Pemisah
+ribuan dihilangkan. Kedua kolom massa dalam kg mencakup semua material.
+Data dipakai untuk memeriksa struktur laporan, tidak untuk menilai kinerja
+fasilitas atau mengaitkannya dengan lot sintetis. Selisih dua kolom dapat
+memiliki berbagai penyebab dan tidak diakui sebagai sampah hilang.
+
+data/harga_rujukan.csv
+Penerbit DLHK Provinsi Kepulauan Bangka Belitung, SiBersih
+https://dev-sibersih.babelprov.go.id/index.php
+Tiga kategori botol dipilih dari laman pengembangan. Nama kategori diringkas
+dan harga disalin sebagai rupiah per kilogram. Rp3.500/kg untuk PET bening
+bersih digunakan sebagai titik acuan ilustratif untuk PET-01. Daftar ini
+tidak memvalidasi harga pasar, ongkos logistik atau stok pemasok di Toba.
+
+Ketiga tabel diperiksa per sumber. Tidak ada penggabungan berdasarkan nama
+fasilitas atau imputasi nilai hilang. Hasil audit ada di hasil/audit_publik.json.
+Jangan menafsirkan 18 baris sebagai 18 pengamatan transaksi sejenis.
+
+B. DELAPAN PENAWARAN SIMULASI
+
+data/lot_simulasi.csv dibuat untuk menguji pertentangan harga, jarak, bukti
+dan ketidakpastian mutu. Identitas PET-01 hingga PET-08 sepenuhnya fiktif.
+
+id             Kunci unik lot simulasi.
+stok_kg        Stok bruto yang dapat dipesan dalam kg bulat.
+harga_rp_kg    Harga bahan per kg, belum termasuk logistik.
+km_pp          Panjang satu perjalanan khusus pulang-pergi.
+mutu_persen    Persentase massa sampel yang memenuhi spesifikasi simulasi.
+margin_poin    Pengurang dalam poin persentase, belum terkalibrasi.
+bukti          1 berarti dinyatakan lengkap, 0 berarti belum lengkap.
+               Demo tidak memeriksa keaslian dokumen secara otomatis.
+
+Bukti harus lengkap dan mutu dikurangi margin harus mencapai syarat pembeli.
+Semua strategi menguji syarat yang sama. Satu pembeli memenuhi permintaan
+tepat dalam kilogram bulat. Untuk lot i, x adalah kg dan y adalah keputusan
+pakai (1) atau lewati (0). Berlaku y ≤ x ≤ stok × y. Biaya perjalanan
+dikenakan satu kali bila x positif. Batas biaya dibulatkan turun ke rupiah.
+SciPy menggunakan MILP melalui HiGHS. Untuk verifikasi kecil, enumerasi
+memeriksa setiap kombinasi. Bila biaya perjalanan suatu kombinasi tetap,
+mengambil bahan dari harga terendah dahulu memberi biaya bahan minimum.
+Kombinasi yang menyisakan lot tak terpakai juga terwakili oleh subsetnya.
+Aplikasi luring memakai enumerasi dengan delapan lot tetap.
+
+C. BERKAS HASIL DAN PEMBANDING
+
+skenario.csv        252 baris seluruh kombinasi. Kolom hasil biaya kosong
+                    saat stok kurang. selisih_rp positif berarti lebih murah
+                    daripada urutan harga satuan, termasuk biaya angkut.
+sensitivitas.csv    Ringkasan per toleransi untuk kasus yang dapat dipenuhi.
+ringkasan.json      Jumlah layak, kurang, dan cocok dengan enumerasi.
+kasus_web.json      Kasus yang dibaca uji_web.cjs untuk uji lintas bahasa.
+paspor.json         Empat kasus penerimaan, rincian lot dan cadangan.
+gangguan.csv        Hasil 1.000 variasi berpasangan, nilai awal acak 22122026.
+masukan_gangguan.csv  Delapan baris penawaran per variasi. Gunakan uji dan id
+                    sebagai kunci. Kolom turun berarti penurunan mutu dalam
+                    poin saat penerimaan.
+gangguan.json       Rata-rata berat ditahan dan selisih biaya rencana.
+unit.txt            Hasil uji unit Python.
+uji_browser_engine.txt  Perbandingan mesin JavaScript dan MILP.
+run.txt             Ringkasan eksekusi tolok ukur.
+
+Dalam uji tambahan, stok awal dikali 75–125% dan harga dikali 90–110%
+dengan langkah satu poin lalu dibulatkan. Jarak PP disampling dari 8–76 km.
+Penurunan mutu disampling dari 0, 1, 2, atau 3 poin. Pilihan dalam setiap
+rentang diskret berpeluang sama. Kedua kebijakan menerima kondisi sama.
+Biaya diukur sebelum pemesanan cadangan. Asumsi gangguan belum diperoleh
+dari fasilitas. Pengulangan lot yang sama tidak menambah jumlah mitra.
+
+D. BACAAN UTAMA
+
+Kajian harga PET di Indonesia, lihat halaman 28–32
+https://www.thecirculateinitiative.org/wp-content/uploads/Mapping-Local-Plastic-Recycling-Supply-Chains-Insights-from-Selected-Cities-in-Indonesia.pdf
+
+Optimasi simbiosis industri dan pemodelan arus material
+https://doi.org/10.1016/j.jclepro.2020.124073
+https://doi.org/10.1016/j.jclepro.2023.139778
+
+Produk pembanding dan rujukan model peristiwa
+https://www.recykal.com/marketplace-dc
+https://www.circularise.com/industry/plastics
+https://www.gs1.org/standards/epcis
+
+Dokumentasi pemecah masalah MILP
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html

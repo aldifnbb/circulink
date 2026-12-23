@@ -1,0 +1,80 @@
+CIRCULINK PET    /    CUVAVE
+Sustainable Industry Hack 2026   •   Track 3 Digital Circular Economy
+Paket bukti konsep komputasional   •   22 Desember 2026
+
+COBA DALAM SATU MENIT
+
+1. Ekstrak paket ZIP terlebih dahulu. Di dalam folder CircuLink, buka folder
+   demo lalu klik dua kali index.html. Gunakan Chrome atau Edge terkini.
+   Demo berjalan luring tanpa memasang Python atau membuat akun.
+2. Perhatikan biaya Rp3.730.000 dan jarak 28 km untuk pesanan 1.000 kg.
+3. Klik “Coba selisih timbang”. Buka PET-01 untuk menelusuri kekurangan 40 kg.
+   Hanya 960 kg diterima. Usulan PET-08 belum dihitung sebagai penerimaan.
+4. Klik “Unduh catatan CSV” untuk menyimpan hasil. Perubahan hanya berlaku
+   selama halaman terbuka. Muat ulang untuk kembali ke simulasi awal.
+
+ISI PAKET
+
+demo/                          Aplikasi luring dan kode HTML, CSS, JavaScript.
+Analisis_CircuLink.ipynb       Tujuh sel kode beserta keluaran dan grafik.
+data/                          Tiga cuplikan publik dan delapan lot sintetis.
+hasil/                         CSV, JSON, dan catatan hasil uji.
+mesin.py                       Optimasi MILP dan pemeriksaan penerimaan.
+uji.py                         Audit data dan pemeriksaan 252 skenario.
+test_mesin.py                  Empat belas pengujian unit.
+tekanan.py                     Seribu uji sensitivitas berpasangan.
+uji_web.cjs                    Pemeriksaan JavaScript terhadap hasil Python.
+panduan/01_Demo_dan_pitch.txt  Naskah presentasi dan tanya jawab.
+panduan/02_Sumber_dan_data.txt Sumber, definisi dan keterbatasan.
+panduan/03_Pendaftaran.txt     Isian ringkas, tautan dan berkas manual.
+panduan/04_Uji_lapangan.txt    Pedoman pengumpulan data dengan izin.
+panduan/formulir_pilot.csv     Format kosong untuk catatan yang disamarkan.
+
+MENJALANKAN ULANG PENGUJIAN DI WINDOWS
+
+Ini opsional jika hanya ingin membuka demo. Di File Explorer, buka folder
+CircuLink yang memuat mesin.py lalu ketik powershell di bilah alamat.
+Dengan Python 3.12 dan koneksi internet untuk mengunduh paket, jalankan
+perintah berikut satu per satu.
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe test_mesin.py
+.\.venv\Scripts\python.exe uji.py
+.\.venv\Scripts\python.exe tekanan.py
+
+Untuk lingkungan yang persis sama, versi tercatat di versi_uji.txt.
+Setelah instalasi, pengujian berjalan lokal. Simpan salinan hasil awal
+sebelum menguji variasi sendiri. uji.py dan tekanan.py menulis ulang
+CSV dan JSON uji. Log TXT merupakan rekaman pengujian paket awal.
+Untuk membuka notebook interaktif, lanjutkan di PowerShell.
+
+.\.venv\Scripts\python.exe -m pip install jupyterlab matplotlib
+.\.venv\Scripts\python.exe -m jupyterlab Analisis_CircuLink.ipynb
+
+Pilih kernel dari lingkungan yang sama. Jalankan semua sel berurutan.
+Bila Node.js sudah terpasang, setelah uji.py gunakan perintah ini untuk
+membandingkan hasil antara JavaScript dan Python.
+
+node uji_web.cjs
+
+Keluaran yang diharapkan adalah 14 uji unit lulus, 252 skenario cocok
+dan 4 rekonsiliasi cocok. Dari 252 skenario, 144 layak dan 108 kekurangan
+stok. Uji tambahan menghasilkan 1.000 pasang keputusan.
+
+CATATAN TEKNIS
+
+Python membaca data/lot_simulasi.csv. Demo luring membawa salinan sendiri
+dalam demo/data.js agar dapat dibuka tanpa server. Mengubah CSV tidak
+mengubah aplikasi. Untuk latihan, gunakan “Ubah penawaran” di layar.
+Pertahankan data awal untuk menguji kembali angka proposal. Uji acuan dan
+beberapa skenario penerimaan bergantung pada delapan ID dan nilai awal.
+
+Gunakan data simulasi saat demo. Tidak ada penyimpanan terpusat, verifikasi
+dokumen otomatis, koneksi sensor, kontrak pembelian, atau pengiriman pesanan.
+Kode QR memuat identitas simulasi. Buka ID di layar untuk melihat catatan sesi.
+Penggunaan data industri memerlukan izin dan sistem penyimpanan yang sesuai.
+
+Paket ini disusun dengan bantuan AI untuk draf, pemrograman, dan analisis.
+Tim perlu memeriksa isi, mengulang uji, menyesuaikan kontribusi nyata serta
+memastikan ketentuan orisinalitas dan keterbukaan penggunaan AI dari panitia.

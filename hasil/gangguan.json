@@ -1,0 +1,26 @@
+{
+  "seed": 22122026,
+  "n": 1000,
+  "harga_dulu_rp": {
+    "n_lebih_murah": 710,
+    "median_penghematan_pct": 2.499
+  },
+  "dekat_dulu_rp": {
+    "n_lebih_murah": 894,
+    "median_penghematan_pct": 4.284
+  },
+  "tanpa_margin_rp": {
+    "n_lebih_murah": 0,
+    "median_penghematan_pct": -8.492
+  },
+  "tahan_kg": {
+    "rata_kg": 175.352,
+    "jumlah_ada_tahan": 321
+  },
+  "tahan_tanpa_margin_kg": {
+    "rata_kg": 579.451,
+    "jumlah_ada_tahan": 745
+  },
+  "selisih_rata_rp": 305026.052,
+  "n_margin_lebih_banyak_ditahan": 69
+}

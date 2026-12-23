@@ -1,0 +1,46 @@
+{
+  "python": "3.12.10",
+  "scipy": "1.18.1",
+  "total": 252,
+  "layak": 144,
+  "kurang": 108,
+  "cocok": 252,
+  "hasil": [
+    {
+      "toleransi_pct": 0,
+      "n_layak": 48,
+      "lebih_murah": 27,
+      "sama": 21,
+      "lebih_mahal": 0,
+      "median_hemat_pct": 0.654,
+      "min_hemat_pct": 0.0,
+      "maks_hemat_pct": 14.651,
+      "jarak_lebih_pendek_dari_min_biaya": 0,
+      "median_km": 62.0
+    },
+    {
+      "toleransi_pct": 2,
+      "n_layak": 48,
+      "lebih_murah": 24,
+      "sama": 13,
+      "lebih_mahal": 11,
+      "median_hemat_pct": 0.306,
+      "min_hemat_pct": -1.944,
+      "maks_hemat_pct": 14.095,
+      "jarak_lebih_pendek_dari_min_biaya": 17,
+      "median_km": 56.0
+    },
+    {
+      "toleransi_pct": 5,
+      "n_layak": 48,
+      "lebih_murah": 23,
+      "sama": 11,
+      "lebih_mahal": 14,
+      "median_hemat_pct": 0.0,
+      "min_hemat_pct": -3.056,
+      "maks_hemat_pct": 14.095,
+      "jarak_lebih_pendek_dari_min_biaya": 19,
+      "median_km": 54.0
+    }
+  ]
+}

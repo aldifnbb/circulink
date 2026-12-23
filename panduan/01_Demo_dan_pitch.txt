@@ -1,0 +1,93 @@
+CUVAVE   /   PANDUAN DEMO CIRCULINK PET
+
+NASKAH PEMBUKA SEKITAR 45 DETIK
+
+“Kalau pengolah memesan satu ton botol PET dan timbangan hanya menunjukkan
+960 kilogram, berapa banyak yang boleh dilaporkan? Lalu dari mana kita
+memenuhi sisanya?
+
+Kami dari CUVAVE mengembangkan CircuLink. Sebelum truk berangkat, sistem
+memilih kombinasi pasokan berdasarkan mutu, bukti, biaya bahan dan jarak.
+Saat truk tiba, petugas mencatat hasil timbang per lot. Dalam simulasi kami,
+sistem menelusuri 40 kilogram yang kurang ke PET-01, lalu mengusulkan
+pengganti dari PET-08. Angka yang diterima tetap 960 kilogram.
+
+Kami sudah menguji logika keputusan pada 252 skenario. Kami ingin bekerja
+dengan bank sampah dan pengolah untuk mengukur biaya per kilogram yang
+benar-benar diterima.”
+
+DEMO TIGA MENIT   /   PEMBAGIAN YANG DIUSULKAN
+
+00.00–00.45  Aldi membuka dengan naskah di atas. Tunjukkan bahwa tiap
+             kumpulan barang punya satu kode lot dan satu asal.
+
+00.45–01.25  Nahesson memperlihatkan rencana awal. PET-04 tampak murah,
+             tetapi 95 dikurangi margin 3 menjadi 92, di bawah syarat 95%.
+             PET-07 tidak memiliki bukti lengkap. CircuLink memilih PET-01
+             dan PET-03. Bahan Rp3.590.000 ditambah 28 km × Rp5.000
+             menghasilkan Rp3.730.000. Harga per kg termurah menghasilkan
+             biaya keseluruhan Rp3.922.000 karena jaraknya mencapai 134 km.
+
+01.25–02.10  Klik “Coba selisih timbang”. Buka PET-01 dan tunjukkan 400 kg
+             dipesan, 360 kg sampai, selisih 40 kg. Tutup paspor dan jelaskan
+             usulan tambahan 40 kg dari PET-08 seharga Rp190.000. Unduh
+             catatan CSV. Baris usulan tidak memiliki angka timbang.
+
+02.10–02.40  Ubah mutu uji PET-01 menjadi 94% dengan berat tetap 360 kg.
+             Klik “Periksa dan hitung kekurangan”. Dari pesanan 1.000 kg,
+             600 diterima, 360 ditahan dan 40 belum datang. Dibutuhkan
+             pengganti 400 kg. Pasokan yang ditahan menunggu pemeriksaan.
+
+02.40–03.00  Marojahan menutup. “Selisih awal Rp192.000 hampir habis bila
+             seluruh pesanan tetap ditagih dan perlu ada pengiriman tambahan.
+             Karena itu, yang akan kami ukur di lapangan adalah biaya bersih
+             per kilogram yang diterima setelah seluruh koreksi.”
+
+DUA PERCOBAAN CADANGAN
+
+• Pulihkan contoh awal. Atur berat 500 kg, mutu 95%, ongkos 2500, toleransi
+  0%. Klik “Hitung rencana”. Hasilnya Rp1.800.000 dan 76 km. Ubah toleransi
+  ke 2% lalu hitung lagi. Hasilnya Rp1.835.000 dan 24 km. Pembeli dapat
+  menilai apakah tambahan Rp35.000 layak untuk memangkas 52 km.
+• Dengan mutu 95% dan lot awal, masukkan pesanan 3000 kg. Stok yang lolos
+  hanya 2.650 kg. Sistem menunjukkan kekurangan 350 kg dan tidak mengeluarkan
+  alokasi yang mustahil.
+
+PERTANYAAN JURI YANG PERLU DILATIH
+
+Apa bedanya dengan pasar digital atau paspor material yang sudah ada?
+Produk seperti Recykal dan Circularise telah mendukung perdagangan atau
+ketertelusuran. Di sini kami menguji hubungan langsung antara keputusan
+biaya dan jarak, selisih di timbangan, serta pemilihan cadangan dari lot
+yang belum dipakai. Kami belum menilai semua fungsi produk pesaing dan
+tidak mengklaim penemuan pertama di dunia.
+
+Mengapa tidak melatih model AI?
+Data transaksi berpasangan belum ada. Aturan pengadaan dapat dirumuskan
+secara matematis dan diuji dengan memeriksa semua kombinasi kecil. Kelak
+data nyata bisa dipakai untuk mengestimasi ketidakpastian mutu.
+
+Apakah 252 kasus berarti akurasi 100% di lapangan?
+Uji tersebut memeriksa kesesuaian logika dua metode. Sebanyak 108 kasus
+memang tidak dapat dipenuhi. Pada 144 kasus layak, biaya dan jarak cocok.
+Kami masih harus membuktikan bahwa asumsi model berlaku di fasilitas.
+
+Mengapa menahan seluruh lot yang mutunya turun?
+Itu aturan konservatif untuk demo. Pengolah harus menentukan cara uji,
+toleransi, pemilahan ulang dan siapa yang boleh melepas lot. Dalam 1.000
+simulasi, margin menurunkan rata-rata berat ditahan tetapi biaya naik.
+Pada 69 kasus berat ditahan justru lebih besar meski margin digunakan.
+
+Bagaimana jika satu truk mengunjungi beberapa pemasok?
+Versi awal mengenakan satu perjalanan pulang-pergi untuk setiap lot.
+Rute gabungan, jadwal dan kapasitas kendaraan memerlukan perluasan model.
+
+Berapa sampah dan emisi yang berhasil dikurangi?
+Belum ada pengukuran lapangan. Kilogram yang diterima tidak otomatis
+menjadi hasil daur ulang. Verifikasi produk, sisa proses, tujuan sebelumnya,
+konsumsi bahan bakar dan muatan diperlukan sebelum menghitung dampak.
+
+Siapa yang membayar?
+Hipotesisnya pengolah atau bank sampah induk membayar Rp300.000 per bulan.
+Dengan 20 pesanan per bulan, manfaat bersih sebelum langganan perlu mencapai
+rata-rata Rp15.000 per pesanan. Harga dan kesediaan membayar belum diuji.

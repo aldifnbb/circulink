@@ -1,0 +1,4 @@
+toleransi_pct,n_layak,lebih_murah,sama,lebih_mahal,median_hemat_pct,min_hemat_pct,maks_hemat_pct,jarak_lebih_pendek_dari_min_biaya,median_km
+0,48,27,21,0,0.654,0.0,14.651,0,62.0
+2,48,24,13,11,0.306,-1.944,14.095,17,56.0
+5,48,23,11,14,0.0,-3.056,14.095,19,54.0

@@ -1,0 +1,1 @@
+id_pesanan,id_induk,id_lot,kode_pemasok,kode_rute,tanggal_penawaran,target_kg,mutu_min_persen,stok_kg,harga_rp_kg,km_pp,tarif_rp_km,mutu_persen,margin_poin,bukti,dipesan_kg,tiba_kg,mutu_uji_persen,diterima_kg,ditahan_kg,selisih_kg,tagihan_bahan_bersih_rp,angkut_aktual_rp,biaya_tambahan_rp,rekonsiliasi_menit,kode_alasan

@@ -1,0 +1,140 @@
+{
+  "rencana": {
+    "kg": 1000,
+    "km": 28,
+    "material": 3590000,
+    "angkut": 140000,
+    "total": 3730000,
+    "alokasi": {
+      "PET-01": 400,
+      "PET-03": 600
+    },
+    "min_rp": 3730000,
+    "batas_rp": 3730000
+  },
+  "riwayat": [
+    {
+      "kasus": "sesuai",
+      "catatan": {
+        "PET-01": {
+          "timbang": 400,
+          "mutu": 98,
+          "terima": 400,
+          "tahan": 0,
+          "selisih": 0
+        },
+        "PET-03": {
+          "timbang": 600,
+          "mutu": 99,
+          "terima": 600,
+          "tahan": 0,
+          "selisih": 0
+        }
+      },
+      "diterima": 1000,
+      "kekurangan": 0,
+      "pengganti": null
+    },
+    {
+      "kasus": "kurang_40",
+      "catatan": {
+        "PET-01": {
+          "timbang": 360,
+          "mutu": 98,
+          "terima": 360,
+          "tahan": 0,
+          "selisih": 40
+        },
+        "PET-03": {
+          "timbang": 600,
+          "mutu": 99,
+          "terima": 600,
+          "tahan": 0,
+          "selisih": 0
+        }
+      },
+      "diterima": 960,
+      "kekurangan": 40,
+      "pengganti": {
+        "kg": 40,
+        "km": 8,
+        "material": 150000,
+        "angkut": 40000,
+        "total": 190000,
+        "alokasi": {
+          "PET-08": 40
+        },
+        "min_rp": 190000,
+        "batas_rp": 190000
+      }
+    },
+    {
+      "kasus": "tahan_mutu",
+      "catatan": {
+        "PET-01": {
+          "timbang": 400,
+          "mutu": 94,
+          "terima": 0,
+          "tahan": 400,
+          "selisih": 0
+        },
+        "PET-03": {
+          "timbang": 600,
+          "mutu": 99,
+          "terima": 600,
+          "tahan": 0,
+          "selisih": 0
+        }
+      },
+      "diterima": 600,
+      "kekurangan": 400,
+      "pengganti": {
+        "kg": 400,
+        "km": 36,
+        "material": 1377500,
+        "angkut": 180000,
+        "total": 1557500,
+        "alokasi": {
+          "PET-05": 350,
+          "PET-08": 50
+        },
+        "min_rp": 1557500,
+        "batas_rp": 1557500
+      }
+    },
+    {
+      "kasus": "selisih_dan_mutu",
+      "catatan": {
+        "PET-01": {
+          "timbang": 360,
+          "mutu": 93,
+          "terima": 0,
+          "tahan": 360,
+          "selisih": 40
+        },
+        "PET-03": {
+          "timbang": 580,
+          "mutu": 98,
+          "terima": 580,
+          "tahan": 0,
+          "selisih": 20
+        }
+      },
+      "diterima": 580,
+      "kekurangan": 420,
+      "pengganti": {
+        "kg": 420,
+        "km": 36,
+        "material": 1452500,
+        "angkut": 180000,
+        "total": 1632500,
+        "alokasi": {
+          "PET-05": 350,
+          "PET-08": 70
+        },
+        "min_rp": 1632500,
+        "batas_rp": 1632500
+      }
+    }
+  ]
+}

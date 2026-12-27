@@ -28,6 +28,10 @@ Data dipakai untuk memeriksa struktur laporan, tidak untuk menilai kinerja
 fasilitas atau mengaitkannya dengan lot sintetis. Selisih dua kolom dapat
 memiliki berbagai penyebab dan tidak diakui sebagai sampah hilang.
 
+Saat penyusunan proposal, tampilan daring pada baris ke-7 menunjukkan
+fasilitas dan tonase berbeda dari arsip. Tonase Dusun Pematang di baris ke-10
+juga berbeda. Gunakan CSV di paket untuk mengulang audit cuplikan lama.
+
 data/harga_rujukan.csv
 Penerbit DLHK Provinsi Kepulauan Bangka Belitung, SiBersih
 https://dev-sibersih.babelprov.go.id/index.php

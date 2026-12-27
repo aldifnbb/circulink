@@ -18,8 +18,9 @@ benar-benar diterima.”
 
 DEMO TIGA MENIT   /   PEMBAGIAN YANG DIUSULKAN
 
-00.00–00.45  Aldi membuka dengan naskah di atas. Tunjukkan bahwa tiap
-             kumpulan barang punya satu kode lot dan satu asal.
+00.00–00.45  Aldi membuka Dasbor sambil membacakan naskah di atas.
+             Tunjukkan “Panduan singkat” dan grafik biaya atau jarak.
+             Klik “Mulai simulasi” untuk membuka Perencanaan.
 
 00.45–01.25  Nahesson memperlihatkan rencana awal. PET-04 tampak murah,
              tetapi 95 dikurangi margin 3 menjadi 92, di bawah syarat 95%.
@@ -45,9 +46,10 @@ DEMO TIGA MENIT   /   PEMBAGIAN YANG DIUSULKAN
 
 DUA PERCOBAAN CADANGAN
 
-• Pulihkan contoh awal. Atur berat 500 kg, mutu 95%, ongkos 2500, toleransi
-  0%. Klik “Hitung rencana”. Hasilnya Rp1.800.000 dan 76 km. Ubah toleransi
-  ke 2% lalu hitung lagi. Hasilnya Rp1.835.000 dan 24 km. Pembeli dapat
+• Buka Panduan dan pilih “Atur ulang simulasi”. Di Perencanaan, masukkan
+  500 kg, mutu 95%, ongkos 2500, dan toleransi 0%. Klik “Hitung rencana”.
+  Hasilnya Rp1.800.000 dan 76 km. Ubah toleransi ke 2% lalu hitung lagi.
+  Hasilnya Rp1.835.000 dan 24 km. Pembeli dapat
   menilai apakah tambahan Rp35.000 layak untuk memangkas 52 km.
 • Dengan mutu 95% dan lot awal, masukkan pesanan 3000 kg. Stok yang lolos
   hanya 2.650 kg. Sistem menunjukkan kekurangan 350 kg dan tidak mengeluarkan

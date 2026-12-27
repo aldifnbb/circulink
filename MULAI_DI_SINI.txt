@@ -1,17 +1,41 @@
 CIRCULINK PET    /    CUVAVE
 Sustainable Industry Hack 2026   •   Track 3 Digital Circular Economy
-Paket bukti konsep komputasional   •   22 Desember 2026
+Purwarupa untuk simulasi   •   Pembaruan 25 Desember 2026
 
 COBA DALAM SATU MENIT
 
-1. Ekstrak paket ZIP terlebih dahulu. Di dalam folder CircuLink, buka folder
-   demo lalu klik dua kali index.html. Gunakan Chrome atau Edge terkini.
-   Demo berjalan luring tanpa memasang Python atau membuat akun.
-2. Perhatikan biaya Rp3.730.000 dan jarak 28 km untuk pesanan 1.000 kg.
-3. Klik “Coba selisih timbang”. Buka PET-01 untuk menelusuri kekurangan 40 kg.
-   Hanya 960 kg diterima. Usulan PET-08 belum dihitung sebagai penerimaan.
-4. Klik “Unduh catatan CSV” untuk menyimpan hasil. Perubahan hanya berlaku
-   selama halaman terbuka. Muat ulang untuk kembali ke simulasi awal.
+1. Ekstrak ZIP. Buka folder CircuLink, lalu klik dua kali demo\index.html
+   di Chrome atau Edge. Demo bisa digunakan tanpa internet, akun, atau Python.
+2. Di Dasbor, buka “Panduan singkat” untuk pengenalan empat langkah.
+   Tekan “Lanjut” hingga selesai lalu pilih “Coba contoh 1.000 kg”.
+   Untuk langsung masuk ke Perencanaan, pilih “Mulai simulasi” di Dasbor.
+3. Lihat biaya Rp3.730.000 dan total jarak 28 km. Pilih “Coba selisih timbang”.
+   Buka PET-01 untuk melihat mengapa dari 1.000 kg hanya 960 kg diterima.
+   Sisa 40 kg dari PET-08 masih berupa usulan dengan biaya Rp190.000.
+4. Simpan hasil lewat “Ekspor CSV”. Ada dua berkas terpisah untuk rencana
+   dan penerimaan. Data hanya bertahan sampai halaman dimuat ulang.
+   Untuk mengulang, buka Panduan lalu pilih “Atur ulang simulasi”.
+
+COBA SENDIRI
+
+• Di Dasbor, bandingkan biaya dan jarak ketiga strategi pengadaan.
+• Buka Persediaan lot dan pilih PET-04 untuk memeriksa alasan penolakan.
+  Pilih “Ubah penawaran” untuk mencoba harga, stok, atau mutu lain.
+• Di Perencanaan, naikkan kebutuhan menjadi 3.000 kg dengan data awal.
+  Tekan “Hitung rencana”. Apakah stok yang lolos cukup?
+• Buka Glosarium dari menu atau Panduan untuk mencari arti istilah.
+  Ikon informasi di samping istilah juga membuka penjelasan.
+
+MENJALANKAN SERVER LOKAL DI WINDOWS (OPSIONAL)
+
+Jika lingkungan .venv sudah ada, buka PowerShell pada folder CircuLink
+yang berisi mesin.py. Jalankan perintah berikut.
+
+.\.venv\Scripts\python.exe -m http.server 8080 --bind 127.0.0.1 --directory demo
+
+Buka http://127.0.0.1:8080/ di peramban. Hentikan server dengan Ctrl+C.
+Folder .venv tidak disertakan. Jika belum ada, gunakan cara klik dua kali
+di atas atau ganti .\.venv\Scripts\python.exe dengan py jika Python tersedia.
 
 ISI PAKET
 
@@ -24,6 +48,7 @@ uji.py                         Audit data dan pemeriksaan 252 skenario.
 test_mesin.py                  Empat belas pengujian unit.
 tekanan.py                     Seribu uji sensitivitas berpasangan.
 uji_web.cjs                    Pemeriksaan JavaScript terhadap hasil Python.
+uji_antarmuka.py               Uji tata letak dan alur di Chromium.
 panduan/01_Demo_dan_pitch.txt  Naskah presentasi dan tanya jawab.
 panduan/02_Sumber_dan_data.txt Sumber, definisi dan keterbatasan.
 panduan/03_Pendaftaran.txt     Isian ringkas, tautan dan berkas manual.
@@ -43,10 +68,10 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe uji.py
 .\.venv\Scripts\python.exe tekanan.py
 
-Untuk lingkungan yang persis sama, versi tercatat di versi_uji.txt.
+Versi paket pengujian perhitungan tercatat di versi_uji.txt.
 Setelah instalasi, pengujian berjalan lokal. Simpan salinan hasil awal
 sebelum menguji variasi sendiri. uji.py dan tekanan.py menulis ulang
-CSV dan JSON uji. Log TXT merupakan rekaman pengujian paket awal.
+CSV dan JSON uji. Log TXT menyimpan rekaman pengujian.
 Untuk membuka notebook interaktif, lanjutkan di PowerShell.
 
 .\.venv\Scripts\python.exe -m pip install jupyterlab matplotlib
@@ -61,6 +86,17 @@ node uji_web.cjs
 Keluaran yang diharapkan adalah 14 uji unit lulus, 252 skenario cocok
 dan 4 rekonsiliasi cocok. Dari 252 skenario, 144 layak dan 108 kekurangan
 stok. Uji tambahan menghasilkan 1.000 pasang keputusan.
+
+PENGUJIAN ANTARMUKA (OPSIONAL)
+
+Langkah berikut hanya diperlukan untuk menjalankan pengujian otomatis,
+bukan untuk membuka demo. Gunakan lingkungan .venv yang sama.
+
+.\.venv\Scripts\python.exe -m pip install playwright
+.\.venv\Scripts\python.exe -m playwright install chromium
+.\.venv\Scripts\python.exe uji_antarmuka.py
+
+Lihat hasil/uji_antarmuka.txt untuk cakupan dan batas pengujian.
 
 CATATAN TEKNIS
 

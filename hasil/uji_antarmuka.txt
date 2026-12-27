@@ -1,0 +1,28 @@
+CUVAVE   /   UJI ANTARMUKA CIRCULINK
+25 Desember 2026   •   Chromium 143.0.7499.0   •   Playwright
+
+Paket dengan kode sumber, dibuka lokal melalui demo/index.html
+Tata letak lolos: 24 lebar × 6 halaman dan 3 dialog.
+Alur 1366 px lulus, termasuk kedua ekspor CSV.
+Alur 390 px lulus, termasuk kedua ekspor CSV.
+Selesai tanpa kesalahan JavaScript. Chromium 143.0.7499.0
+
+Versi satu berkas HTML, dibuka lokal
+Alur 1366 px lulus, termasuk kedua ekspor CSV.
+Alur 390 px lulus, termasuk kedua ekspor CSV.
+Selesai tanpa kesalahan JavaScript. Chromium 143.0.7499.0
+
+Uji tata letak memeriksa apakah lebar konten melampaui wadahnya pada
+Dasbor, Perencanaan, Persediaan lot, Penerimaan, Panduan, Glosarium,
+paspor material, formulir ubah penawaran, dan panduan singkat.
+Lebar area tampilan dalam piksel dengan tinggi 820 piksel
+320, 344, 360, 375, 390, 412, 480, 560, 640, 650, 740, 761, 798, 850,
+860, 900, 980, 1000, 1024, 1121, 1190, 1280, 1440, 1920.
+
+Alur interaktif diuji pada 1366 × 870 dan 390 × 870 piksel.
+Contoh pesanan 1.000 kg menghasilkan biaya Rp3.730.000 dan jarak 28 km.
+Pada simulasi selisih, hanya 960 kg diterima. Usulan 40 kg dari PET-08
+tetap terpisah dalam CSV. Lihat uji_antarmuka.py untuk tiap pemeriksaan.
+
+Dimensi diatur di peramban. Uji ini belum mencakup perangkat fisik,
+peramban lain, kemudahan penggunaan oleh petugas, atau validasi industri.

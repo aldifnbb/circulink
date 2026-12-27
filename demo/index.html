@@ -1,28 +1,28 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CircuLink PET · CUVAVE</title><link rel="stylesheet" href="style.css"></head>
-<body><header><div class="wrap top"><div class="brand"><span class="mark"></span>CircuLink</div><nav aria-label="Ruang kerja"><button id="planning" aria-pressed="true">Perencanaan</button><button id="delivery" aria-pressed="false">Penerimaan</button></nav><span class="team">CUVAVE</span></div></header>
-<main class="wrap">
-<div class="lead"><div><div class="eyebrow">SIMULASI &nbsp; / &nbsp; BOTOL PET BENING</div><h1 id="title">Rencana pengadaan</h1></div><button class="outline" id="download">Unduh rencana CSV</button></div>
-<section id="planningTab">
-<div class="layout">
-<aside class="panel settings"><h2>Kebutuhan pembeli</h2>
-<form id="params">
-<label for="qty">Berat pesanan <small>kg</small></label><input required type="number" id="qty" min="1" max="100000" step="1" value="1000">
-<label for="pur">Mutu minimum per lot <small>%</small></label><input required type="number" id="pur" min="0" max="100" step="1" value="95">
-<label for="rate">Tarif angkut <small>Rp/km</small></label><input required type="number" id="rate" min="0" max="1000000" step="1" value="5000">
-<fieldset><legend>Toleransi biaya</legend><div class="choices"><label><input type="radio" name="eps" value="0" checked><span>0%</span></label><label><input type="radio" name="eps" value="2"><span>2%</span></label><label><input type="radio" name="eps" value="5"><span>5%</span></label></div></fieldset>
-<p class="muted">Cari jarak terpendek dalam batas tambahan biaya dari harga total minimum.</p>
-<button class="primary full">Hitung rencana</button></form>
-<button class="link full" id="reset">Pulihkan contoh awal</button>
-</aside>
-<div id="summary" aria-live="polite"></div>
-</div>
-<section class="panel inventory"><div class="sectiontitle"><div><h2>Persediaan pemasok</h2><p class="muted">Pilih ID lot untuk membuka paspor material.</p></div><button class="outline" id="edit">Ubah penawaran</button></div>
-<div class="scroll" id="stock"></div></section>
-</section>
-<section id="deliveryTab" hidden></section>
-<footer><b>CircuLink PET</b> &nbsp; Semua pemasok dan transaksi di sini adalah simulasi. Perubahan disimpan selama halaman terbuka.</footer>
-</main>
-<dialog id="passport"><div class="sectiontitle"><h2>Paspor material</h2><button type="button" class="outline" id="close">Tutup</button></div><div id="detail"></div></dialog>
-<dialog id="editor"><div class="sectiontitle"><h2>Ubah penawaran</h2><button type="button" class="outline" id="cancel">Batal</button></div><p class="muted">Perubahan akan memulai simulasi baru dan menghapus isian penerimaan sebelumnya.</p><form id="offers"></form></dialog>
-<dialog id="confirm"><h2>Mulai rencana baru?</h2><p>Isian penerimaan saat ini akan dihapus. Unduh datanya terlebih dahulu jika diperlukan.</p><div class="sectiontitle"><button class="outline" id="keep">Batal</button><button id="restart" class="primary">Mulai ulang</button></div></dialog>
-<script src="data.js"></script><script src="solver.js"></script><script src="ui.js"></script></body></html>
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#064e43">
+  <title>CircuLink · Simulasi pengadaan PET</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Langsung ke isi</a>
+  <aside id="sidebar" aria-label="Menu CircuLink"></aside>
+  <header id="top"></header>
+  <main id="content" tabindex="-1">
+    <div id="view"></div>
+    <noscript>Aktifkan JavaScript untuk mencoba simulasi CircuLink.</noscript>
+    <footer>CircuLink · CUVAVE <span>Data simulasi. Perubahan hanya berlaku selama halaman terbuka.</span></footer>
+  </main>
+  <nav id="mobile" aria-label="Navigasi ponsel"></nav>
+  <dialog id="modal" aria-labelledby="dialogtitle"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="data.js"></script>
+  <script src="solver.js"></script>
+  <script src="icons.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>
